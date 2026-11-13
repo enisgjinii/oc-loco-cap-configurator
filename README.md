@@ -2,6 +2,8 @@
 
 A 3D product page and side-embroidery configurator for the **Classic Snapback Hat**. Customers rotate a real 3D cap, then choose a design for the left side, the right side, or both, with a live preview and live pricing.
 
+**Live demo:** https://oc-loco-builder.vercel.app
+
 Built as a self-contained front-end that a Shopify theme (or any host page) embeds and talks to through a small event API.
 
 ## Features
