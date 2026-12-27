@@ -130,3 +130,16 @@ vercel --prod   # production
 - The app reports selections through events only; the Shopify `/cart/add.js` call and variant mapping belong to the theme.
 - The model is fairly low-poly and has no fabric texture; a higher-detail GLB would improve realism.
 - Decal sizes and heights are tuned for this model and may need adjusting if it is replaced.
+
+---
+
+## Author & maintainer
+
+**Enis Gjini** — Full-Stack Engineer & founder of [ANEN Builds](https://anenbuilds.com)  
+Kosovo · Available worldwide
+
+I build software for products that don't fit into templates — real-time 3D configurators, custom commerce platforms, business software and AI-powered tools — from the first interface to the infrastructure behind it.
+
+**OC LOCO Cap Configurator** is part of my project portfolio. It is built with React, Three.js, Vite. See [AUTHOR.md](AUTHOR.md) for my full profile.
+
+[GitHub](https://github.com/enisgjinii) · [Portfolio](https://enis-gjini.framer.website/) · [ANEN Builds](https://anenbuilds.com) · [LinkedIn](https://linkedin.com/in/enisgjinii) · [hello@enis.dev](mailto:hello@enis.dev)
